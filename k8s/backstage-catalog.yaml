@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: gcp-platform-lab
+  description: GKE Autopilot, ArgoCD, Kyverno, Observability, and Gemini SRE Copilot
+spec:
+  owner: eazevedo
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sre-copilot
+  description: Vertex AI Gemini SRE Copilot with Google Search grounding and read-only GKE/Prometheus tools
+  annotations:
+    backstage.io/kubernetes-id: sre-copilot
+    google.com/cloud-run-service: sre-copilot
+spec:
+  type: service
+  lifecycle: experimental
+  owner: platform-team
+  system: gcp-platform-lab

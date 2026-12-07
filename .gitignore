@@ -1,0 +1,54 @@
+# Lab secrets & GCP service account keys
+.secrets/
+*key*.json
+*credentials*.json
+application_default_credentials.json
+*.p12
+
+# Local Terrakube clone, Compose state & TLS certificates
+.terrakube/
+*.pem
+*.key
+*.crt
+rootCA*
+
+# Terraform local cache, state & variable overrides
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
+credentials.tfrc.json
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Kubernetes & kubeconfig
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Python / SRE Copilot local artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS, editors & logs
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
+*.bak
+.idea/
+.vscode/
